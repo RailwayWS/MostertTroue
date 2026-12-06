@@ -271,16 +271,6 @@
       "hasDiet": false,
       "timestamp": "2026-04-11T04:00:07.260Z"
     },
-    "-OpvV-5gurYqNa5NabDH": {
-      "attendance": "yes",
-      "dietDetails": "",
-      "email": "teach.schoonbee@gmail.com",
-      "guests": [
-        "Stephanie Schoonbee "
-      ],
-      "hasDiet": false,
-      "timestamp": "2026-04-11T07:44:39.837Z"
-    },
     "-OqAXjhNPBbEOro37PPc": {
       "attendance": "yes",
       "dietDetails": "Vegan, vol fiemies ",
@@ -395,6 +385,194 @@
       ],
       "hasDiet": false,
       "timestamp": "2026-10-11T13:44:30.850Z"
+    },
+    "-P483XhbnqjD5oJGFgdf": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "sonja.bez@gmail.com",
+      "guests": [
+        "Oom Deon",
+        "Tannie Sonja ",
+        "Surina "
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-17T08:54:49.955Z"
+    },
+    "-P4wXHT6Mr9qJ8lz0urA": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "janniepans@gmail.com",
+      "guests": [
+        "Christine Coetzee",
+        "Jannie Pansegrouw "
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-27T08:45:25.759Z"
+    },
+    "-P4y0iJxNKKq-mpVWw-F": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Markus Beiler"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-27T15:42:23.547Z"
+    },
+    "-P4yRGIyRlKM9CiQvz8F": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Rannie Thona"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-27T17:38:22.584Z"
+    },
+    "-P4ySn3Uz2FlwxSJ7zjc": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Stephanie Schoonbee",
+        "Hanno Roodman "
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-27T17:45:02.883Z"
+    },
+    "-P4yYqgoO8_SV6cDCaN8": {
+      "attendance": "yes",
+      "dietDetails": "Gluten free (Etienne).",
+      "email": "annemi.joubert2@gmail.com",
+      "guests": [
+        "Annemi Joubert",
+        "Etienne de Villiers"
+      ],
+      "hasDiet": true,
+      "timestamp": "2026-10-27T18:11:30.735Z"
+    },
+    "-P5Bd59-w8NlXm7YaIeM": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "1justindevilliers@gmail.com",
+      "guests": [
+        "Justin (Time) De Villiers"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-30T11:49:05.790Z"
+    },
+    "-P5Dvc7CSgJWX2DdRxQz": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "johanvdmgts@gmail.com",
+      "guests": [
+        "Johan Van der Merwe",
+        "Megan Keehn"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-10-30T22:29:17.960Z"
+    },
+    "-P6IataCI1vvyWMJB7sX": {
+      "attendance": "no",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Tannie Annie"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:32:32.397Z"
+    },
+    "-P6Ib7UN8Rbf-lI2umyZ": {
+      "attendance": "no",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Oom Johan",
+        "Tannie San"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:33:33.530Z"
+    },
+    "-P6IbJh6N2khQ1iez-Ck": {
+      "attendance": "no",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Tannie Cornel",
+        "Oom Werner",
+        "Rene",
+        "Mia",
+        "Kaylee"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:34:23.560Z"
+    },
+    "-P6IbOwWX1ok6DlskQ70": {
+      "attendance": "no",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Tannie lenie",
+        "Gert"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:34:45.026Z"
+    },
+    "-P6IfS1DlehNyzjbh2t_": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Leandro Bezuidenhout",
+        "Alebertien Bezuidenhout",
+        "Brandt Bezuidenhout"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:52:26.255Z"
+    },
+    "-P6IfY74D2bdYrqyTAJb": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Leah Bezuidenhout",
+        "Gideon Bezuidenhout"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T06:52:51.207Z"
+    },
+    "-P6IinUdgJ5wEwEA5bwe": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Marie",
+        "Josh"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T07:07:04.683Z"
+    },
+    "-P6Ij1DfIlPnVu666AUm": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Oupa Jacobus",
+        "Ouma Anna",
+        "Elaine"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T07:08:05.037Z"
+    },
+    "-P6IjAjSyHLiZS0bqvBY": {
+      "attendance": "yes",
+      "dietDetails": "",
+      "email": "",
+      "guests": [
+        "Ds Johan"
+      ],
+      "hasDiet": false,
+      "timestamp": "2026-11-13T07:08:43.999Z"
     }
   }
 }
